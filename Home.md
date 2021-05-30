@@ -98,9 +98,13 @@ En esta sección presentaremos los calendarios y las organizaciones.
 ### 4.3.	Plan de fases.
 El desarrollo del sistema se llevará a cabo de fases con un límite de tiempo establecido ya que contamos con dos semanas.
 ### 5.	Referencias. 
+
 •	Analizamos las características y requisitos de nuestro proyecto y tomamos los requerimientos del Método RUT.
+
 •	Arduino es una placa que se utiliza para desarrollar ordenadores.
+
 •	Como analista recomendaría ser preciso a la hora de desarrollar su plan de trabajo y ser totalmente claro con el usuario con los costos. 
+
 •	https://controlautomaticoeducacion.com/arduino/servomotor/ 
 
 
