@@ -59,16 +59,20 @@ Como es natural el listado de suposiciones y restricciones se incrementa durante
 ### 2.3.	Entregables del proyecto.
 
 A continuación, se indican y describen cada uno de los artefactos que serán generados y utilizados por el proyecto y que constituyen los entregables. Esta lista constituye la configuración de RUP desde la perspectiva de artefactos, y que proponemos para este proyecto. Es preciso destacar que de acuerdo con la filosofía de RUP (y de todo proceso iterativo e incremental), todos los artefactos son objeto de modificaciones a lo largo del proceso de desarrollo, con lo cual, sólo al término del proceso podríamos tener una versión definitiva y completa de cada uno de ellos. Sin embargo, el resultado de cada iteración y los hitos del proyecto están enfocados a conseguir un cierto grado de completitud y estabilidad de los artefactos. Esto será indicado más adelante cuando se presenten los objetivos de cada iteración.
+
 1)	**Plan de desarrollo del hardware.**
+
 El plan de desarrollo del circuito eléctrico que funciona a través de un código fuente.
+
 2)	**Diagrama de casos de uso.**
+
 Es un modelo de las funciones del circuito, vistas desde la perspectiva de los actores externos (personas y mascota).
 
 **3)	Modelo objetos.**
 
 Es un modelo que describe la realización de cada caso de uso del negocio, estableciendo los actores internos, la información que en términos generales manipulan y los flujos de trabajo asociados al caso de uso del negocio.
 
-**4)	Visión. **
+4)	Visión.
 
 Nuestro propósito es facilitarle la alimentación de mascotas, por ello buscamos simplificar esta actividad por medio de sistema o circuito electrónico manejado por un código fuente, queremos garantizar un hardware totalmente funcional para el usuario. 
 **5)	Evaluación del plan de trabajo.**
