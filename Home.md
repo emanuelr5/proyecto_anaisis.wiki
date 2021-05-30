@@ -16,7 +16,8 @@ Para el desarrollo del sistema automático de alimentación canino o felino se d
 
 Nos propusimos implementar el siguiente circuido digital utilizando Arduino implementando las funciones a través de c++.
 
-**### 1.1. Propósitos:** 
+### 1.1. Propósitos:
+
 El propósito del Plan de Desarrollo del Hardware es proporcionar la información necesaria para manejar y controlar los componentes electrónicos que se utilizaran en el proyecto. En él se describe el enfoque de desarrollo del Hardware.
 Los componentes utilizados en el Hardware y su funcionalidad son:
 •	Jumper 20cm (macho-macho): conecta el Arduino a la protoboard, y el Arduino al servo motor.
