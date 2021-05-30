@@ -65,8 +65,11 @@ El plan de desarrollo del circuito eléctrico que funciona a través de un códi
 Es un modelo de las funciones del circuito, vistas desde la perspectiva de los actores externos (personas y mascota).
 
 **3)	Modelo objetos.**
+
 Es un modelo que describe la realización de cada caso de uso del negocio, estableciendo los actores internos, la información que en términos generales manipulan y los flujos de trabajo asociados al caso de uso del negocio.
+
 **4)	Visión. **
+
 Nuestro propósito es facilitarle la alimentación de mascotas, por ello buscamos simplificar esta actividad por medio de sistema o circuito electrónico manejado por un código fuente, queremos garantizar un hardware totalmente funcional para el usuario. 
 **5)	Evaluación del plan de trabajo.**
 Se estará entregando el circuito en su etapa final, durante el tiempo establecido durante el catedrático del curso de análisis de sistemas, séptimo semestre de ingeniería en sistemas.
